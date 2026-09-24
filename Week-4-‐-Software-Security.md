@@ -119,3 +119,31 @@ Log off once done with a Web Application
 
 Authentication:
 To further protect data, we can take steps to ensure the site we connect to is legitimate and data is not readable by people who should not be able to see it.
+
+Week 4
+Fake money is very bad
+
+The only way to own a farm is to inherit one
+
+Check the links to the lessons for malware. Not very smart. Hm.
+
+Pop-up malware might not even be sophisticated enough to harm a computer or survive a restart; interesting. 
+
+Compare Wireshark to a 3-year-old asking constant questions
+
+Plausible deniability, a good friend to have (What are? Politicians now?)
+
+Each packet has a few different fields, like Russian dolls
+
+Top layer holds the important information; bottom layer holds the raw data.
+
+Cut the network connection if you believe that the network or what came over the network was malicious. 
+
+If you try to connect to a web server and it does not have anything available, you will most likely get an error message.
+
+Getting the name of a website is a very useful tool to have, as it allows you to see what's going on. 
+
+Http = No security/Encryption
+
+Https = Secure/encrypted
+
