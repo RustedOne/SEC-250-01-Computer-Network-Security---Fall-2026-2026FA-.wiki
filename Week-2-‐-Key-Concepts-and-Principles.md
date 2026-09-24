@@ -146,18 +146,43 @@ A business continuity plan should be put in place clearly identifying the roles 
 Stakeholders need to be trained and the business continuity plan should be tested to check that it works as required when actually it has to be put into action. 
 As every event or incident is not a crisis, a senior person should be empowered to identify a crisis when it arises, as he has the maturity and knowledge to declare a situation a crisis.
 
+Threats aren’t just true hackers; they can be from the environment itself, such as a basement flooding or a car coming through your window.
 
+There will always be vulnerabilities at home
 
+We are making our homes more vulnerable with all of the smart tech we are putting into them. Such as Roomba and wireless security cameras.
 
+“My lightbulbs are mining crypto security.”
 
+Bot nets are groups are groups of automated systems that have been hijacked and are used remotely by hackers and other groups to use their processing power to do other things they are not supposed to. 
 
+Data rots, and we own nothing. (This is why I frequent second-hand stores.)
 
+You cannot make traps within your home; this is illegal due to entrapment laws
 
+Vibe Code work is becoming an issue. 
 
+Don’t work three jobs in one company; that is a bad idea and will get you burned out. 
 
+Don’t make things in the company's time. They will try to steal it from you, as it belongs to them.
 
+I’m going to get radicalized, lamo
 
+Alot of companies are trying to become the next Netflix; this is NOT a long-term solution.
 
+C, I, A Stands for CONFIDENTIALITY, INTEGRITY, AVAILABILITY. This is super important, as these can be used in a variety of ways to identify and classify risks when they are labeled as such.
+Phone Stuff
 
+Threats: Open access to phone, unsecured wifi, Water, EMP, solar flares, dormant virus,
 
- 
+Vulnerabilities: No casing, unprotected communication, no security features, no lock screen, non-verified apps
+
+Attacks: Phishing, Hacking, Spyware, malicious apps, bad websites
+
+Protective Measures: Phone casing, Encrypted Calls, HTTPS, Security protocols
+
+Supply chain attack that can be used to target a different person/group, as you would not be the intended victim.
+
+APTS are a major threat, but most people aren’t big or important enough to register on their radar.
+
+Geopolitical stuff must be taken into account with this stuff.
