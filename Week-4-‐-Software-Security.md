@@ -118,4 +118,4 @@ Don’t save your credentials in a web browser
 Log off once done with a Web Application
 
 Authentication:
-
+To further protect data, we can take steps to ensure the site we connect to is legitimate and data is not readable by people who should not be able to see it.
