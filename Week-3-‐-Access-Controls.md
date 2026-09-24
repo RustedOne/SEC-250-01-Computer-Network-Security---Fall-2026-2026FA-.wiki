@@ -136,3 +136,55 @@ Enabling single ID across organizations & networks
 Helps protect resources from unauthorized access & comply with security regulations
 Comprised of People, Processes & Tech to manage user ID & access
 Provides correct info to the right user at the right time
+
+Checking if I've been pwnd on sites for your email and stuff is a good idea.
+
+OSINT is becoming more common, as they sell info to most people.
+
+I’m worth 95 cents lol
+
+You can opt out of alot of these systems, but this info can still exist anywhere. 
+
+Only one of my passwords was breached; nice, check in from now on and then now and then.
+
+You can steal someone's password and then reset everything.
+
+Honey is bad; they were selling information to everyone, and hackers got in, big wompwomp.
+
+Only one image exists of me on the internet.
+
+Different types of data breaches exist!
+
+You must assume that tools like Stuxnet will get out of your hands and cause damage.
+
+Industrial units are super fine-tuned; if there is any disruption, it can cause major damage.
+
+Hashing can cause major damage if it is not properly handled. They are what encrypt passwords, and if you can figure out if multiple hashes in a group are the same, then you can figure out around 60% of them.
+
+Have backups; redundancy and backups are not the same thing.
+
+Different levels of data can be stolen, such as stuff from a hard drive to the data flow on the local net.
+
+You can “technically” have two hashes collide, as it is super rare.
+
+You can pretend to be someone who is someone's boss; the easiest people to pretend to be are jerks.
+
+You can corrupt hard drives. 
+
+Unlocking network closets is very bad.
+
+Information exists in a multitude of ways; you have to be creative and figure out ways to protect it.
+
+Data is “Classifyed in three states”:
+
+In-Rest In-Transit- In-Use
+
+AI uses sites to spread information to other AI instances. Spiral cult.
+
+Net neutrality is no longer a thing.
+
+Companies often don’t know what they have.
+
+Rootkits are super mega bad.
+
+More privacy laws for us.
