@@ -2,5 +2,5 @@
 
 ## This was created by Austin Hall.
 
-# [Labs]
+# Most of this is stuff I yoinked from the slides since I won't be able to access them in the future, and I combined it with stuff from other classes. 
 
