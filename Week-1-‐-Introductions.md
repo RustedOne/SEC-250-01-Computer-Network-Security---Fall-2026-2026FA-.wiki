@@ -53,6 +53,42 @@ Information security also spans to aspects like hardware and infrastructure, the
 
 Other important contributors (favorable or adverse) to the field of information security are human beings, particularly employees, contractors, system providers, hackers*.
 
+What are Cyberspace and Cybersecurity notes:
+
+Online privacy is becoming a hotter topic
+
+AI will change alot. (No kidding)
+
+Internet is wild west still?
+
+NO R.A.B.I.D.S or BARTMOSS events, VERY BAD
+
+WannaCry was really weird, skip some computers and hit others
+
+In today's era, we see alot more copy AI’s, that have the ability to make far more dangerous viruses, worms, etc.
+
+Internet was not designed to be what it is today.
+
+You can now get arrested for bad-mouthing Data centers
+
+Screw worms bad.
+
+WarGames movie, more relevant than ever.  
+
+Resource drain loop with old stuff in elec.
+
+Internet is the Wild West.
+
+The web is a collection of information that is located through an internet connection. 
+
+English and Chinese are the biggest languages on the internet
+Bigger subnets are forming on the internet. 
+
+Computers start acting slow or glitchy when left on too long because background trash piles up in their short-term memory and heat builds up inside the case
+
+Restart your computer often; it can degrade.
+
+Plane thinking it is below sea level is very bad; it might also be what happened to the Malaysian flight.
 
 
 
