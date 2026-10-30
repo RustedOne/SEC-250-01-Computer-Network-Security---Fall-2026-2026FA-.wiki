@@ -245,4 +245,7 @@ C
 1
 1
 
+OSI Model: Open Systems Interconnection. 
+<img width="560" height="456" alt="OSI-7-layers" src="https://github.com/user-attachments/assets/759f8365-17ac-4452-8937-790266453f36" />
+
 
